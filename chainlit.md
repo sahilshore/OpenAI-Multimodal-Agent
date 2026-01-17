@@ -1,14 +1,11 @@
-# Welcome to Chainlit! 🚀🤖
+## How Chainlit Is Used in This Project
 
-Hi there, Developer! 👋 We're excited to have you on board. Chainlit is a powerful tool designed to help you prototype, debug and share applications built on top of LLMs.
+Chainlit is used as the conversational interface layer for the OpenAI Multimodal Agent. It handles real-time user interaction and input management, allowing users to communicate with the AI through a chat-based UI.
 
-## Useful Links 🔗
+In this project, Chainlit:
+- Listens for user messages using the `@cl.on_message` callback
+- Accepts text, image, and audio inputs from the chat interface
+- Passes user inputs to the OpenAI models for processing
+- Displays AI-generated responses back to the user in real time
 
-- **Documentation:** Get started with our comprehensive [Chainlit Documentation](https://docs.chainlit.io) 📚
-- **Discord Community:** Join our friendly [Chainlit Discord](https://discord.gg/k73SQ3FyUh) to ask questions, share your projects, and connect with other developers! 💬
-
-We can't wait to see what you create with Chainlit! Happy coding! 💻😊
-
-## Welcome screen
-
-To modify the welcome screen, edit the `chainlit.md` file at the root of your project. If you do not want a welcome screen, just leave this file empty.
+Chainlit simplifies the development of LLM-powered applications by providing an interactive UI, file upload support, and event-driven message handling without requiring frontend code.
